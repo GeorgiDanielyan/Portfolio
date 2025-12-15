@@ -1,0 +1,65 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #111;
+}
+
+.banner {
+  width: 800px;
+  height: 350px;
+  padding: 40px;
+  background: linear-gradient(135deg, #f05a5a, #1f2a44);
+  border-radius: 20px;
+  position: relative;
+}
+
+/* Georgi */
+.title-box {
+  display: inline-block;
+  background: #0e2a47;
+  padding: 15px 35px;
+  border-radius: 14px;
+}
+
+.title {
+  color: white;
+  font-size: 48px;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+/* Front-End + badge */
+.subtitle-box {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.subtitle {
+  background: white;
+  color: #0e2a47;
+  font-size: 32px;
+  font-weight: 700;
+  padding: 12px 25px;
+  border-radius: 14px;
+}
+
+.badge {
+  background: #e85c5c;
+  color: white;
+  padding: 10px 20px;
+  font-size: 18px;
+  font-weight: 700;
+  border-radius: 14px;
+}
+
